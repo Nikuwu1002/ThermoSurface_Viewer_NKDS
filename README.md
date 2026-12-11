@@ -14,7 +14,7 @@ Bei Startproblemen befinden sich Protokolle unter `%LOCALAPPDATA%\ThermoSurface`
 
 
 
-##Alternative
+## Alternative
 1. 01_Programm Herunterladen
 2. Visual Studio Code Herunterladen
 3. Visual Studio Code starten
